@@ -13,3 +13,5 @@
 例如，如果您想使用'plasma'色系，可以将代码中的cmap='viridis'更改为cmap='plasma'。
 
 请根据您的喜好选择适合的色系，并相应地修改代码。
+
+绘制3维自由能面效果较好的有plasma，viridis
