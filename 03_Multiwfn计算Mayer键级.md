@@ -116,7 +116,31 @@
  24 Obtain NICS_ZZ value for non-planar or tilted system
 ```
 
-
+```
+2
+ 0 Return
+                 Export system to various formats of files:
+ 1 Output current structure to .pdb file
+ 2 Output current structure to .xyz file
+ 3 Output current structure and atomic charges to .chg file
+ 4 Output current wavefunction as .wfx file
+ 5 Output current wavefunction as .wfn file
+ 6 Output current wavefunction as Molden input file (.molden)
+ 7 Output current wavefunction as .fch file
+ 8 Output current wavefunction as .47 file
+ 9 Output current wavefunction as old Molekel input file (.mkl)
+ 31 Output current structure to .cml file
+ 32 Output current wavefunction as .mwfn file
+ 33 Output current structure and cell information as .cif file
+              Generate input file of quantum chemistry codes:
+ 10 Gaussian
+ 11 GAMESS-US
+ 12 ORCA         13 NWChem       14 MOPAC
+ 15 PSI4         16 MRCC         17 CFOUR
+ 18 Molpro       19 Dalton       20 Molcas
+ 21 Q-Chem
+ 25 CP2K         26 Quantum ESPRESSO      27 VASP (POSCAR)
+```
 
 
 
