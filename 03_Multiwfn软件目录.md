@@ -60,3 +60,34 @@
  100 Other functions (Part 1)            200 Other functions (Part 2)   
  300 Other functions (Part 3)      
 ```
+
+***
+```
+9
+
+            ================ Bond order analysis ===============
+ -1 Define fragment 1 and 2 for options 1,3,4,7,8,10 (to be defined)
+ 0 Return
+ 1 Mayer bond order analysis
+ 2 Multicenter bond order analysis
+ -2 Multicenter bond order analysis in NAO basis
+ 3 Wiberg bond order analysis in Lowdin orthogonalized basis
+ 4 Mulliken bond order (Mulliken overlap population) analysis
+ 5 Decompose Mulliken bond order between two atoms to orbital contributions
+ 6 Orbital occupancy-perturbed Mayer bond order
+ 7 Fuzzy bond order analysis (FBO)
+ 8 Laplacian bond order (LBO)
+ 9 Decompose Wiberg bond order in NAO basis as atomic orbital pair contribution
+ 10 Intrinsic bond strength index (IBSI)
+ 11 AV1245 index (approximate multicenter bond order for large rings) and AVmin
+
+```
+
+
+
+
+
+
+
+
+
