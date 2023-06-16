@@ -142,6 +142,47 @@
  25 CP2K         26 Quantum ESPRESSO      27 VASP (POSCAR)
 ```
 
+```
+25
+ Hint: You can also input "cp2k" in the main menu to enter this function
+
+
+ Note: Please mention Multiwfn and cite original paper of Multiwfn if you benefits from this function in your study, thank you!
+
+ Input path for generating CP2K input file, e.g. C:\ltwd.inp
+ If press ENTER button directly, will export to modify_SiP460-MOS-1_0.inp
+
+ Generating KIND information...
+
+ -11 Enter the interface for geometry operations
+ -10 Return
+ -9 Other settings
+ -7 Set direction(s) of applying periodic boundary condition, current: XYZ
+ -4 Calculate atomic charges, current: None
+ -3 Set exporting cube file, current: None
+ -2 Toggle exporting .molden file for Multiwfn, current: No
+ -1 Choose task, current: Energy
+  0 Generate input file now!
+  1 Choose theoretical method, current: PBE
+  2 Choose basis set and pseudopotential, current: DZVP-MOLOPT-SR-GTH
+  3 Set dispersion correction, current: None
+  4 Switching between diagonalization and OT, current: Diagonalization
+  5 Set density matrix mixing, current: Broyden mixing
+  6 Toggle smearing electron occupation, current: No
+  7 Toggle using self-consistent continuum solvation (SCCS), current: No
+  8 Set k-points, current: GAMMA only
+ 15 Toggle calculating excited states via TDDFT, current: No
+-4
+ Printing which kind of atomic charge?
+ 0 None
+ 1 Mulliken
+ 2 Lowdin
+ 3 Hirshfeld
+ 4 Hirshfeld-I
+ 5 Voronoi
+ 6 RESP
+ 7 REPEAT
+```
 
 
 
