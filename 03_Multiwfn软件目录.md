@@ -2,6 +2,38 @@
 
 
 
+* Viewing orbitals (main function 0)
+* Calculate properties at a point (main function 1)
+
+* Topology analysis (main function 2)
+
+* Plotting curve map for real space functions (main function 3) 3), including promolecular and deformation properties
+
+* Plotting plane map for real space functions (main function 4) 4), including promolecular and deformation properties
+
+* CalculatCalculating grid data and plotting isosurface map for real space functions (main function 5), including promolecular and deformation properties. Note that in the case of nonorthogonal cell, isosurface map cannot be correctly plotted in Multiwfn, however you can export the grid data as cube file and then visualize it in VMD and VESTA
+
+* Hirshfeld charge, CM5 charge, 1.2*CM5 charge, Mulliken population, Löwdin population, various modified Mulliken populations, PEOE charge, EEM charge (in main function 7), and AIM charge (via basin analysis module)
+
+* Mulliken, Stout-Politzer and SCPA orbital composition analyses, including showing fragment contributions (subfunctions 1~6 in main function 8)
+
+* Mayer bond order, multicenter bond order, Wiberg bond order, Mulliken bond order and its decomposition analysis, orbital occupancy-perturbed Mayer bond order (in main function 9)
+
+* Plotting TDOS TDOS, PDOS, OPDOS, LDOS and MO-PDOS (main function 10)
+
+* Orbital localization by Pipek Mezey method (main function 19)
+
+* Visualization analyses of weak interactions (IGMH, IRI, RDG, DORI)
+
+* Electronic excitation analyses: Electron hole analysis (hole and electron distributions, transition density and transition dipole moment density density, various indices that irrelevant to centroids), NTO analysis, generate natural orbitals of specific excited states, "Check, modify and export configuration coefficients of an excitation", print major MO transitions in all excited states
+
+键级分析（9），
+
+
+
+***
+
+
 ```
 主页：  
 
