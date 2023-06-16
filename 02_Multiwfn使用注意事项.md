@@ -35,18 +35,26 @@
 
 ```
 [Cell] 
-
 14.969 14.969 14.969 90 90 90
-
 [Nval]
-
 Si  4
-
 O  6 
-
 ```
 推荐修改后的molden文件重命名，参考命名modify-SiTiB410-MOS.molden
  
  
 12. 注意使用cp2k的OT算法输出的molden文件中没有轨道能级信息（Ene=0），全都为0。需要用对角化方法才行。  
 
+13. cp2k的inp文件设置输出molden文件的关键词
+```
+The .molden file exported by CP2K can be used as input file of Multiwfn. In order to generate it, you should add the following content in the $DFT section of input file
+
+&PRINT
+    &MO_MOLDEN
+         NDIGITS 9
+         GTO_KIND SPHERICAL
+    &END MO_MOLDEN
+&END PRINT
+
+After calculation, you will obtain a .molden file in current folder.
+```
