@@ -34,11 +34,14 @@
 
 
 ```
-[Cell] 
-14.969 14.969 14.969 90 90 90
-[Nval]
-Si  4
-O  6 
+ [Molden Format]
+ [Cell] 
+ 16.581 16.581 16.581 90 90 90 
+ [Nval] 
+ Si 4
+ P  5
+ [Atoms] AU
+ Si       1      14      24.236605       3.683180      24.676909
 ```
 推荐修改后的molden文件重命名，参考命名modify-SiTiB410-MOS.molden
  
