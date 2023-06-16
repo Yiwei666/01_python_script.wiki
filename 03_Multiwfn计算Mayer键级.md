@@ -59,11 +59,11 @@
  300 Other functions (Part 3)      
 ```
 
-### Mayer键级分析（9 --> 1）
+### Mayer键级分析
 
 ***
 ```
-9
+9  （9 --> 1）
 
             ================ Bond order analysis ===============
  -1 Define fragment 1 and 2 for options 1,3,4,7,8,10 (to be defined)
@@ -84,12 +84,12 @@
 ```
 
 
-### 创建cp2k输入文件（100 --> 2，快捷键输入 cp2k）
+### 创建cp2k输入文件
 
 ***
 
 ```
-100
+100  （100 --> 2，快捷键输入 cp2k）
 
                ============ Other functions (Part 1) ============
  0 Return
