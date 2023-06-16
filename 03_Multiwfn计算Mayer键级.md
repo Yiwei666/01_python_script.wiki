@@ -1,6 +1,3 @@
-### multiwfn 软件目录
-
-
 
 * Viewing orbitals (main function 0)
 * Calculate properties at a point (main function 1)
@@ -30,6 +27,7 @@
 键级分析（9），
 
 
+### Multiwfn 软件目录
 
 ***
 
@@ -61,6 +59,8 @@
  300 Other functions (Part 3)      
 ```
 
+### Mayer键级分析（9 --> 1）
+
 ***
 ```
 9
@@ -84,6 +84,37 @@
 ```
 
 
+### 创建cp2k输入文件（100 --> 2，快捷键输入 cp2k）
+
+***
+
+```
+100
+
+               ============ Other functions (Part 1) ============
+ 0 Return
+ 1 Draw scatter graph between two functions and generate their cube files
+ 2 Export various files (mwfn/pdb/xyz/wfn/wfx/molden/fch/47/mkl...) or generate input file of quantum chemistry programs
+ 3 Calculate molecular van der Waals Volume
+ 4 Integrate a function in whole space
+ 5 Show overlap integral between alpha and beta orbitals
+ 6 Monitor SCF convergence process of Gaussian
+ 8 Generate Gaussian input file with initial guess from fragment wavefunctions
+ 9 Evaluate interatomic connectivity and atomic coordination number
+ 11 Calculate overlap and centroid distance between two orbitals
+ 12 Biorthogonalization between alpha and beta orbitals
+ 13 Calculate HOMA and Bird aromaticity index
+ 14 Calculate LOLIPOP (LOL Integrated Pi Over Plane)
+ 15 Calculate intermolecular orbital overlap
+ 17 Generate Fock/KS matrix based on orbital energies and coefficients
+ 18 Yoshizawa's electron transport route analysis
+ 19 Generate new wavefunction by combining fragment wavefunctions
+ 20 Calculate Hellmann-Feynman forces
+ 21 Calculate properties based on geometry information for specific atoms
+ 22 Detect pi orbitals, set occupation numbers and calculate pi composition
+ 23 Fit function distribution to atomic value
+ 24 Obtain NICS_ZZ value for non-planar or tilted system
+```
 
 
 
