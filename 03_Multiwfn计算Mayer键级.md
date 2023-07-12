@@ -1,4 +1,32 @@
+### Real space functions supported by Multiwfn
+---
+```
+• Electron density
+• Gradient norm of electron density
+• Laplacian of electron density
+• Value of orbital wavefunction
+• Electron spin density
+• Hamiltonian kinetic energy density K(r)
+• Lagrangian kinetic energy density G(r)
+• Electrostatic potential from nuclear / atomic charges
+• Electron localization function (ELF) defined by Becke and the one defined by Tsirelson
+• Localized orbital locator (LOL) defined by Becke and the one defined by Tsirelson
+• Local information entropy
+• Electrostatic potential (ESP)
+• van der Waals potential
+• Reduced density gradient (RDG) with/without promolecular approximation
+• sign(22) (product of the sign of the second largest eigenvalue of electron density Hessian matrix and electron density) with/without promolecular approximation
+• Exchange-correlation density, correlation hole and correlation factor
+• Average local ionization energy (ALIE)
+• Source function
+• Interaction region indicator (IRI) and IRI-
+• Electron delocalization range function EDR(r;d) and orbital overlap distance function D(r)
+• The gg function defined in Independent Gradient Model (IGM) and IGM based on Hirshfeld partition (IGMH)
 
+```
+
+### Functions available for analyzing periodic wavefunction（P50）
+---
 * Viewing orbitals (main function 0)
 * Calculate properties at a point (main function 1)
 
