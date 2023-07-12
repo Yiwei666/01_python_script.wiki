@@ -1,27 +1,28 @@
 ### Real space functions supported by Multiwfn
 ---
 ```
-• Electron density
-• Gradient norm of electron density
-• Laplacian of electron density
-• Value of orbital wavefunction
-• Electron spin density
-• Hamiltonian kinetic energy density K(r)
-• Lagrangian kinetic energy density G(r)
-• Electrostatic potential from nuclear / atomic charges
-• Electron localization function (ELF) defined by Becke and the one defined by Tsirelson
-• Localized orbital locator (LOL) defined by Becke and the one defined by Tsirelson
-• Local information entropy
-• Electrostatic potential (ESP)
-• van der Waals potential
-• Reduced density gradient (RDG) with/without promolecular approximation
-• sign(22) (product of the sign of the second largest eigenvalue of electron density Hessian matrix and electron density) with/without promolecular approximation
-• Exchange-correlation density, correlation hole and correlation factor
-• Average local ionization energy (ALIE)
-• Source function
-• Interaction region indicator (IRI) and IRI-
-• Electron delocalization range function EDR(r;d) and orbital overlap distance function D(r)
-• The gg function defined in Independent Gradient Model (IGM) and IGM based on Hirshfeld partition (IGMH)
+(1)电子密度
+(2)电子密度的梯度
+(3)电子密度的拉普拉斯函数
+(4)轨道波函数。轨道可以是正则分子轨道、定域化轨道、自然轨道、NTO、NBO、NHO、NAO等，取决于输入文件类型
+(5)电子自旋密度或自旋极化参数
+(6)电子的哈密顿动能密度K(r)
+(7)电子的拉格朗日动能密度G(r)
+(8)由原子核产生的静电势。如果用.chg文件（记录了原子电荷数值）作为输入文件，则对应的是原子电荷产生的静电势
+(9)电子定域化函数(Electron localization function, ELF)。包括Becke和Tsirelson各自提出的形式。开壳层体系的Becke的ELF所用的具体形式是由笔者导出的，见《电子定域化函数的含义与函数形式》（物理化学学报,27,2786-2792）
+(10)定域化轨道指示函数(Localized orbital locator,LOL)。包括Becke和Tsirelson各自提出的形式。关于ELF、LOL和电子密度拉普拉斯函数的简介可参见《电子定域性的图形分析》（http://sobereva.com/63）
+(11)局部信息熵
+(12)总静电势(ESP)
+(13)约化密度梯度(RDG)
+(14)Promolecular近似下的RDG
+(15)Sign(lambda2)*rho（电子密度Hessian矩阵第二大本征值的符号乘以电子密度）
+(16)Promolecular近似下的Sign(lambda2)*rho
+(17)电子的交换穴、相关穴、相关因子
+(18)平均局部离子化能(ALIE)
+(19)源函数(Source function)
+(20)电子离域范围函数(EDR)
+(21)轨道重叠距离函数D(r)
+(22)独立梯度模型(IGM）的δg函数 
 
 ```
 
