@@ -36,7 +36,11 @@ plt.show()
  [0.73208674 0.09074295 0.98055228 0.40418252 0.52016324]
  [0.93199871 0.92313477 0.63541021 0.86438306 0.20729728]]
 ```
-:heart: 热力图
+:heart: 热力图示例
+
+<p align="center">
+  <img src="image/simpleHeatMap.png" alt="Image Description" width="500">
+</p>
 
 
 
