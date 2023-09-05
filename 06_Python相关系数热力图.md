@@ -108,6 +108,24 @@ print(df.head())
 print(df.tail())
 ```
 
+◽ 结果示例
+```
+         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
+Element                         ...                                   
+P             -1.2770     1.57  ...           0.096               2.19
+Ti            -0.1411     1.79  ...           0.057               1.54
+Mg             0.3604     1.99  ...           0.018               1.31
+
+[3 rows x 14 columns]
+         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
+Element                         ...                                   
+P             -1.2770     1.57  ...           0.096               2.19
+Ti            -0.1411     1.79  ...           0.057               1.54
+Mg             0.3604     1.99  ...           0.018               1.31
+
+[3 rows x 14 columns]
+```
+
 - 选择单行：
 
 ```python
@@ -115,7 +133,8 @@ print(df.tail())
 row = df.loc['P']  # 选择Element为'P'的行
 print(row)
 ```
-结果示例
+
+◽ 结果示例
 ```
 Distribution        -1.277
 BL(X-O)              1.570
@@ -142,7 +161,7 @@ element_column = df['Distribution']
 print(element_column)
 ```
 
-结果示例
+◽ 结果示例
 ```
 Element
 P    -1.2770
@@ -159,7 +178,7 @@ subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
 print(subset)
 ```
 
-结果示例
+◽ 结果示例
 ```
          Distribution  BL(X-O)
 Element                       
