@@ -39,13 +39,12 @@ plt.show()
 :heart: 热力图示例
 
 <p align="center">
-  <img src="image/simpleHeatMap.png" alt="Image Description" width="500">
+  <img src="Yiwei666/01_python_script/image/simpleHeatMap.png" alt="Image Description" width="500">
 </p>
 
 
-
-
 :dart: 相关系数二维矩阵生成
+
 ```python
 import pandas as pd
 
@@ -64,6 +63,7 @@ print(correlation_array)
 ```
 
 :dart: 示例演示
+
 ```python
 import pandas as pd
 import seaborn as sns
