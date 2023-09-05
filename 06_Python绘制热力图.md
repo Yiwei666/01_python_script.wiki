@@ -25,9 +25,7 @@ plt.ylabel('Y-axis')
 plt.show()
 ```
 
-:dart: 结果演示
-
-:heart: 二维数组(对应相关系数矩阵)
+:dart: 二维数组(对应相关系数矩阵)
 
 ```
 [[0.68972186 0.56360496 0.05990044 0.92045314 0.46344738]
@@ -36,6 +34,7 @@ plt.show()
  [0.73208674 0.09074295 0.98055228 0.40418252 0.52016324]
  [0.93199871 0.92313477 0.63541021 0.86438306 0.20729728]]
 ```
+
 :heart: 热力图示例
 
 <p align="center">
@@ -61,6 +60,17 @@ correlation_array = correlation_matrix.values
 
 print(correlation_array)
 ```
+
+:dart: data.txt原始表格数据结构
+
+```
+         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
+Element                         ...                                   
+P             -1.2770     1.57  ...           0.096               2.19
+Ti            -0.1411     1.79  ...           0.057               1.54
+Mg             0.3604     1.99  ...           0.018               1.31
+```
+
 
 - 示例演示
 
