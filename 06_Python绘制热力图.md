@@ -39,7 +39,7 @@ plt.show()
 :heart: 热力图示例
 
 <p align="center">
-  <img src="Yiwei666/01_python_script/image/simpleHeatMap.png" alt="Image Description" width="500">
+  <img src="https://github.com/Yiwei666/01_python_script/blob/main/image/simpleHeatMap.png?raw=true" alt="Image Description" width="500">
 </p>
 
 
