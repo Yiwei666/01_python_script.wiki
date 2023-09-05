@@ -96,6 +96,24 @@ print(df)
 
 3. `delimiter='\t' `指定文件中的分隔符。这里假设文件中的数据是用制表符分隔的。如果是逗号分隔，可以将 delimiter 参数设置为逗号 ','。
 
+- 要查看DataFrame的列名所在的第一行，可以使用df.columns属性，如下所示：
+
+```python
+
+# 查看表格的第一行，即列名所在行
+column_names = df.columns
+print(column_names)
+```
+
+◻️ 结果示例
+```
+[3 rows x 14 columns]
+Index(['Distribution', 'BL(X-O)', 'BL(X-Si)', 'MBO(X-O)', 'MBO(X-Si)',
+       'MC(Si)', 'MC(Silicate)', 'ΔPMF(X-O)', 'ΔPMF(X-Si)', 'CN(X-O)',
+       'CN(X-Si)', 'Edensity(X-O)', 'Edensity(X-Si)', 'Electronegativity'],
+      dtype='object')
+```
+
 
 - 查看数据的前几行或后几行：
 
