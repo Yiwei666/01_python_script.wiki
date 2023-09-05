@@ -62,6 +62,18 @@ correlation_array = correlation_matrix.values
 print(correlation_array)
 ```
 
+:dart: data.txt原始表格数据结构
+
+```
+Element  Distribution  X-O_BL  X-Si_BL
+P         -1.277         1.57    2.33
+Ti        -0.1411        1.79    2.59
+Mg         0.3604        1.99    2.82
+```
+
+注意：返回的 DataFrame 数据结构中  Element 列为索引列，不同于常规的数据列
+
+
 
 ✍️ **pd.read_csv相关语法**
 
@@ -70,6 +82,9 @@ print(correlation_array)
 data = pd.read_csv('data.txt', sep='\t', index_col=0)
 
 df = pd.read_csv('data.txt', index_col=0, header=0, delimiter='\t')
+
+# 打印数据框
+print(df)
 
 ```
 
@@ -82,16 +97,47 @@ df = pd.read_csv('data.txt', index_col=0, header=0, delimiter='\t')
 3. `delimiter='\t' `指定文件中的分隔符。这里假设文件中的数据是用制表符分隔的。如果是逗号分隔，可以将 delimiter 参数设置为逗号 ','。
 
 
-:dart: data.txt原始表格数据结构
+- 查看数据的前几行或后几行：
 
-```
-Element  Distribution  X-O_BL  X-Si_BL
-P         -1.277         1.57    2.33
-Ti        -0.1411        1.79    2.59
-Mg         0.3604        1.99    2.82
+```python
+
+# 查看前几行，默认为前5行
+print(df.head())
+
+# 查看后几行，默认为后5行
+print(df.tail())
 ```
 
-:dart: correlation_matrix 相关系数矩阵
+- 选择单行：
+
+```python
+
+row = df.loc['P']  # 选择Element为'P'的行
+print(row)
+```
+
+- 选择单列：
+
+```python
+
+element_column = df['Distribution']
+print(element_column)
+```
+
+
+- 选择多行和多列的子集：
+
+```python
+
+subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
+print(subset)
+```
+
+
+
+
+
+:dart: **correlation_matrix 相关系数矩阵**
 
 ```
                    Distribution   BL(X-O)  ...  Edensity(X-Si)  Electronegativity
