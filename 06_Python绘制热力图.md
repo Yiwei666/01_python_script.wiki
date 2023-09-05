@@ -62,6 +62,31 @@ correlation_array = correlation_matrix.values
 print(correlation_array)
 ```
 
+
+✍️ **pd.read_csv相关语法**
+
+```python
+
+data = pd.read_csv('data.txt', sep='\t', index_col=0)
+
+df = pd.read_csv('data.txt', index_col=0, header=0, delimiter='\t')
+
+```
+
+这里的关键点是：
+
+1. `index_col=0 `指定将文件的第一列作为索引列。
+
+2. `header=0 `指定将文件的第一行作为列名行。如果不设置这个参数，pandas 默认会将第一行作为数据行而不是列名行。
+
+3. `delimiter='\t' `指定文件中的分隔符。这里假设文件中的数据是用制表符分隔的。如果是逗号分隔，可以将 delimiter 参数设置为逗号 ','。
+
+
+
+
+
+
+
 :dart: data.txt原始表格数据结构
 
 ```
