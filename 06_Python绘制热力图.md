@@ -43,7 +43,7 @@ plt.show()
 </p>
 
 
-:dart: 相关系数二维矩阵生成
+- 相关系数二维矩阵生成
 
 ```python
 import pandas as pd
@@ -62,7 +62,7 @@ correlation_array = correlation_matrix.values
 print(correlation_array)
 ```
 
-:dart: 示例演示
+- 示例演示
 
 ```python
 import pandas as pd
