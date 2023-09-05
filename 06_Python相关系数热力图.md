@@ -124,7 +124,6 @@ element_column = df['Distribution']
 print(element_column)
 ```
 
-
 - 选择多行和多列的子集：
 
 ```python
@@ -133,6 +132,15 @@ subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
 print(subset)
 ```
 
+
+- 如果你想查看索引列的所有值，你可以使用以下方式：
+
+```python
+
+# 查看索引列的所有值
+index_column_values = df.index
+print(index_column_values)
+```
 
 
 
