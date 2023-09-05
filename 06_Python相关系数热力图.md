@@ -266,6 +266,6 @@ plt.show()
 ### 参考资料
 ---
 
-✅ https://github.com/Yiwei666/11_kaggle_ML/wiki/07_DataFrame%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84
+✅ DataFrame: https://github.com/Yiwei666/11_kaggle_ML/wiki/07_DataFrame%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84
 
 ✅ emoji: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
