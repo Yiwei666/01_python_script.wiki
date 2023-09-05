@@ -65,11 +65,10 @@ print(correlation_array)
 :dart: data.txt原始表格数据结构
 
 ```
-         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
-Element                         ...                                   
-P             -1.2770     1.57  ...           0.096               2.19
-Ti            -0.1411     1.79  ...           0.057               1.54
-Mg             0.3604     1.99  ...           0.018               1.31
+Element  Distribution  X-O_BL  X-Si_BL
+P         -1.277         1.57    2.33
+Ti        -0.1411        1.79    2.59
+Mg         0.3604        1.99    2.82
 ```
 
 :dart: correlation_matrix 相关系数矩阵
