@@ -115,6 +115,24 @@ print(df.tail())
 row = df.loc['P']  # 选择Element为'P'的行
 print(row)
 ```
+结果示例
+```
+Distribution        -1.277
+BL(X-O)              1.570
+BL(X-Si)             2.330
+MBO(X-O)             1.330
+MBO(X-Si)            0.670
+MC(Si)               0.065
+MC(Silicate)         0.700
+ΔPMF(X-O)            5.460
+ΔPMF(X-Si)           1.220
+CN(X-O)              3.870
+CN(X-Si)             3.780
+Edensity(X-O)        0.195
+Edensity(X-Si)       0.096
+Electronegativity    2.190
+Name: P, dtype: float64
+```
 
 - 选择单列：
 
@@ -122,6 +140,15 @@ print(row)
 
 element_column = df['Distribution']
 print(element_column)
+```
+
+结果示例
+```
+Element
+P    -1.2770
+Ti   -0.1411
+Mg    0.3604
+Name: Distribution, dtype: float64
 ```
 
 - 选择多行和多列的子集：
@@ -132,6 +159,13 @@ subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
 print(subset)
 ```
 
+结果示例
+```
+         Distribution  BL(X-O)
+Element                       
+P             -1.2770     1.57
+Mg             0.3604     1.99
+```
 
 - 如果你想查看索引列的所有值，你可以使用以下方式：
 
