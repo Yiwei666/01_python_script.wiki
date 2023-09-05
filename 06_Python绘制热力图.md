@@ -1,5 +1,5 @@
-
-- 绘制简单的热力图
+### 绘制简单的热力图
+---
 
 ```python
 import numpy as np
@@ -42,7 +42,8 @@ plt.show()
 </p>
 
 
-- 相关系数二维矩阵生成
+### 相关系数二维矩阵生成
+---
 
 ```python
 import pandas as pd
@@ -92,7 +93,8 @@ Electronegativity     -0.998809 -0.971005  ...        0.964069           1.00000
 ```
 
 
-- 示例演示
+### 示例演示
+---
 
 ```python
 import pandas as pd
