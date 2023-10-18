@@ -298,6 +298,40 @@
  22 Delta-g (promolecular approximation)    23 Delta-g (Hirshfeld partition)
  24 Interaction region indicator (IRI)    25 van der Waals potential (probe=C )
  100 User-defined function (iuserfunc=    0), see Section 2.7 of manual
+
+9
+ -10 Return to main menu
+ Draw which kind of map?
+ 1 Color-filled map (with/without contour lines)
+ 2 Contour line map
+ 3 Relief map
+ 4 Shaded surface map
+ 5 Shaded surface map with projection
+ 6 Gradient lines map with/without contour lines
+ 7 Vector field map with/without contour lines
+
+5
+  -10 Return to main menu
+ How many grids in the two dimensions, respectively?
+ (100,100 is recommended)
+ Hint: You can press ENTER button directly to use recommended value
+
+Enter
+
+  -10 Return to main menu
+ Please define the plane to be plotted
+ 1: XY plane   2: XZ plane   3: YZ plane
+ 4: Define by three atoms    5: Define by three given points
+ 6: Input origin and translation vector (For expert users)
+ 7: Parallel to a bond and meantime normal to a plane defined by three atoms
+ 0: Set extension distance for plane type 1~5, current:  4.5000 Bohr
+ -1: Set translation and rotation of the map for plane types 4 and 5
+
+4
+ Input index of three atoms, e.g. 3,6,7
+
+
+
 ```
 
 
