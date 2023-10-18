@@ -122,6 +122,19 @@
 
 ```
 
+- Mayer键级分析脚本
+
+`01_Mayer键级分析脚本.txt` 脚本内容如下，在cmd命令行中需要指出.molden文件的绝对路径
+
+```
+//  cmd 命令行：Multiwfn C:\Users\sun78\Desktop\cp2k_model\56_SiTiB-E\410-OT-200atoms\modify-SiTiB410-MOS-1_0.molden < 01_Mayer键级分析脚本.txt > 键级分析_out.txt
+9 // Bond order analysis 
+1 // Mayer bond order analysis
+y // If outputting bond order matrix to bndmat.txt in current folder? (y/n)
+0 // Return
+q // "q": Exit program gracefully
+```
+
 
 ### 2. 创建cp2k输入文件
 
