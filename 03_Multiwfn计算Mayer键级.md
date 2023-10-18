@@ -284,6 +284,20 @@ q // "q": Exit program gracefully
 
 - 绘图可以参考手册 4.4 Output and plot various properties in a plane
 
+```
+4      // Output and plot specific property in a plane   
+9      // Electron Localization Function (ELF)
+5      // Shaded surface map with projection
+Enter  //  You can press ENTER button directly to use recommended value
+4      // Define by three atoms
+94,219,142  // Input index of three atoms, e.g. 3,6,7
+Return      // GUI界面Return按钮
+-8          // Change length unit of the graph to Angstrom
+0           // Save the graph to a graphical file in current folder
+-5          // Return to main menu
+```
+
+
 **4 Output and plot specific property in a plane**
 
 ```
@@ -375,8 +389,9 @@ Enter
  2 Toggle drawing mesh on the surface, current: ON
  3 Set color transition, current: Rainbow & white/black for out-of-limit data
 
+
+0
+ Graph have been saved as png format with "dislin" prefix in current directory
 ```
-
-
 
 
