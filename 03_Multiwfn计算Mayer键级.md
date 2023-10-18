@@ -127,7 +127,7 @@
 
 ***
 
-** 100 Other functions (Part 1)**
+**100 Other functions (Part 1)**
 
 ```
 100  （100 --> 2，快捷键输入 cp2k）
@@ -229,7 +229,7 @@
 
 ***
 
-** 7 Population analysis and calculation of atomic charges**
+**7 Population analysis and calculation of atomic charges**
 
 ```
 7
@@ -269,4 +269,4 @@
 ### 4. ELF电子局域化分析
 ***
 
-** 4 Output and plot specific property in a plane **
+**4 Output and plot specific property in a plane**
