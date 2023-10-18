@@ -282,6 +282,8 @@ q // "q": Exit program gracefully
 ### 4. ELF电子局域化分析
 ***
 
+- 绘图可以参考手册 4.4 Output and plot various properties in a plane
+
 **4 Output and plot specific property in a plane**
 
 ```
