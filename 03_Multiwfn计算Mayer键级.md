@@ -332,7 +332,6 @@ q // "q": Exit program gracefully
  Hint: You can press ENTER button directly to use recommended value
 
 Enter
-
   -10 Return to main menu
  Please define the plane to be plotted
  1: XY plane   2: XZ plane   3: YZ plane
@@ -346,6 +345,35 @@ Enter
  Input index of three atoms, e.g. 3,6,7
 
 
+92,198,208
+ X/Y/Z of origin of the plane:   26.74921  16.26161  32.08804 Bohr
+ X/Y/Z of end of the plane:       3.10191  18.35527  10.39724 Bohr
+ X/Y/Z of translation vector 1: -0.11670 -0.14073 -0.05058 Bohr, Norm:  0.18969
+ X/Y/Z of translation vector 2: -0.12216  0.16187 -0.16852 Bohr, Norm:  0.26368
+
+ Calculating plane data, please wait...
+ Note: All exponential functions exp(x) with x< -20.000 will be ignored
+ Progress: [##################################################]  100.00 %     /
+
+ Calculation took up wall clock time        16 s
+
+ The minimum of data:  6.382567386005174E-010
+ The maximum of data:  0.922958915338141
+
+          -------- Post-processing menu of plotting plane map --------
+ -9 Only plot the data around certain atoms
+ -8 Change length unit of the graph to Angstrom
+ -7 Multiply the current data by a factor
+ -6 Export the current plane data to plane.txt in current folder
+ -5 Return to main menu
+ -4 Save (load) all plotting settings to (from) an external file
+ -3 Change other plotting settings
+ -2 Set label intervals in X, Y and color scale axes, current:  2.683  3.729    0.100000
+ -1 Show the graph again
+ 0 Save the graph to a graphical file in current folder
+ 1 Set color scale range for filling color
+ 2 Toggle drawing mesh on the surface, current: ON
+ 3 Set color transition, current: Rainbow & white/black for out-of-limit data
 
 ```
 
