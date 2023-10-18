@@ -2,6 +2,7 @@
 - Mayer键级分析
 - 创建cp2k输入文件
 - Mulliken电荷布居分析
+- ELF分析
 
 
 
