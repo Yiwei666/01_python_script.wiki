@@ -15,3 +15,10 @@
 请根据您的喜好选择适合的色系，并相应地修改代码。
 
 绘制3维自由能面效果较好的有plasma，viridis
+
+
+
+<p align="center">
+  <img src="https://github.com/Yiwei666/01_python_script/blob/main/image/color_map.png?raw=true" alt="Image Description" width="900">
+</p>
+
