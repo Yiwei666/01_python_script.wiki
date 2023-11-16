@@ -15,7 +15,7 @@ pbc set {a b c alpha beta gamma } -all    #对所有帧添加晶胞信息
 pbc wrap -all                             # 获取周期性结构
 ```
 
-3.VMD由于周期性边界造成的显示问题，可以将此晶胞内原子脱除周期性
+3. VMD由于周期性边界造成的显示问题，可以将此晶胞内原子脱除周期性
 
 ```
 pbc set {a b c alpha beta gamma } -all
