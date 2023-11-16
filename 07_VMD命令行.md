@@ -1,0 +1,29 @@
+1. 获取周期性结构以及加方框，对于单帧单个结构
+pbc set {a b c alpha beta gamma }
+pbc box -style lines
+pbc box -width 2
+pbc box -color red
+
+
+
+2. 处理含有真实轨迹的多帧xyz文件获取周期性坐标
+pbc set {a b c alpha beta gamma } -all    #对所有帧添加晶胞信息
+pbc wrap -all                             # 获取周期性结构
+
+
+
+3.VMD由于周期性边界造成的显示问题，可以将此晶胞内原子脱除周期性
+pbc set {a b c alpha beta gamma } -all
+pbc -unwrap                               #可以将此晶胞内原子脱除周期性
+pbc box -on                               #可显示晶胞边界
+
+
+
+4. VMD获取多种显示方式的绘图
+使用VMD实现数据可视化，有两种原子，碳和氢，如何分别调整每个原子的半径大小啊，我在菜单下面调整时，所有的原子的大小都同时改变
+
+create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整（假设体系只有这两种粒子）
+对第一个rep，在selected ATOMS框中，输入name C，按enter
+用鼠标选择第二个rep，在在selected ATOMS框中，输入name H，按enter
+得到的两种选择方式，在Drawing Method 用VDW调整大小
+最后可以再创建一个rep (create Rep), selected ATOMS框中输入all,确认，然后用 dynamic bonds进行成键调整。
