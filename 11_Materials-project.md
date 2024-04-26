@@ -12,6 +12,10 @@
 ### 1. 二元化合物形成能
 
 <p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-202833.png" alt="Image Description" width="1000">
+</p>
+
+<p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240426-202330.png" alt="Image Description" width="1000">
 </p>
 
