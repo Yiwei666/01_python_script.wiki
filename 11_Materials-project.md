@@ -6,6 +6,9 @@
 
 - 相图网址：https://next-gen.materialsproject.org/phasediagram
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-203127.png" alt="Image Description" width="1000">
+</p>
 
 # 2. 比较不同相稳定性
 
