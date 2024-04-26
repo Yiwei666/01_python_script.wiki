@@ -37,7 +37,15 @@
 
 
 
-###
+### 2. 相图绘制
+
+### 1. 二元相图
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-181101.png" alt="Image Description" width="700">
+</p>
+
+参考资料：http://www.factsage.cn/fs_pd_c.php
 
 
 
