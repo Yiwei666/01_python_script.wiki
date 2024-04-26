@@ -49,7 +49,27 @@
 
 
 
+# 3. 密度
 
+### 1. Factsage纯物质密度数据库
+
+1. 点击`View Data`模块
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-193342.png" alt="Image Description" width="700">
+</p>
+
+2. 输入化学式
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-193618.png" alt="Image Description" width="700">
+</p>
+
+3. 查看密度
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-193438.png" alt="Image Description" width="700">
+</p>
 
 
 
