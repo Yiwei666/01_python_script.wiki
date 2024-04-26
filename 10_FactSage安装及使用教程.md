@@ -10,11 +10,11 @@
 3. 填写邮箱地址，加载成功后会显示提示信息
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240426-151155.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-151155.png" alt="Image Description" width="500">
 </p>
 
 4. 点击邮箱收到的下载链接
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240426-151416.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-151416.png" alt="Image Description" width="1000">
 </p>
