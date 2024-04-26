@@ -9,3 +9,28 @@
 
 # 2. 比较不同相稳定性
 
+### 1. 二元化合物形成能
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-202330.png" alt="Image Description" width="1000">
+</p>
+
+
+### 2. 三元化合物形成能
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-202653.png" alt="Image Description" width="1000">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
