@@ -24,13 +24,13 @@
 5. 安装成功后页面
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155232.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155232.png" alt="Image Description" width="500">
 </p>
 
 6. 过期时间
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155346.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155346.png" alt="Image Description" width="500">
 </p>
 
 
