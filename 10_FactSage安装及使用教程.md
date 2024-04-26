@@ -5,6 +5,8 @@
 1. 教育版下载网址：http://www.factsage.com/fsedu_download.php
 2. 教育版说明：https://www.factsage.com/FactSageEdu_Info.htm
 
+参考资料：https://mp.weixin.qq.com/s/g-0034AqeucDi27bZk9_lA
+
 网址加载较慢，推荐使用国外代理
 
 3. 填写邮箱地址，加载成功后会显示提示信息
