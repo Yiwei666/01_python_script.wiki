@@ -56,7 +56,7 @@
 1. 点击`View Data`模块
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240426-193342.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-193342.png" alt="Image Description" width="500">
 </p>
 
 2. 输入化学式
