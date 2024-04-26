@@ -1,6 +1,6 @@
 # 1. 下载安装
 
-### 1. 下载页面
+### 1. 官方下载页面
 
 1. 教育版下载网址：http://www.factsage.com/fsedu_download.php
 2. 教育版说明：https://www.factsage.com/FactSageEdu_Info.htm
@@ -21,8 +21,23 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240426-151416.png" alt="Image Description" width="1000">
 </p>
 
+5. 安装成功后页面
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155232.png" alt="Image Description" width="700">
+</p>
+
+6. 过期时间
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-155346.png" alt="Image Description" width="700">
+</p>
 
 
+
+
+
+###
 
 
 
