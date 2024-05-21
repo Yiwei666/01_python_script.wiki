@@ -4,11 +4,23 @@
 
 # 1. 查看三元相图
 
+### 1. 网址
+
 - 相图网址：https://next-gen.materialsproject.org/phasediagram
+
+
+### 2. 常见概念
+
+- `凸包（Convex Hull）`：在材料科学中，凸包是通过在成分和能量空间中找到所有可能的最低能量组合来构建的。这个过程涉及在成分（如不同化学元素的比例）与能量的图中，找到包围所有已知相的最小能量边界。这个边界就是凸包，它表示在给定组成比下所有可能相的最低能量状态。
+
+- `Energy Above Hull`：如果一个材料的"Energy Above Hull"为零，则表明这种材料是完全稳定的，它位于凸包上。如果"Energy Above Hull"的值大于零，则表示这种材料的能量高于凸包，因此它是亚稳定或不稳定的。这个值越大，材料的不稳定性越高。
+
+### 3. 演示界面
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240426-203127.png" alt="Image Description" width="1000">
 </p>
+
 
 # 2. 比较不同相稳定性
 
