@@ -42,7 +42,13 @@
 </p>
 
 
+# 3. 不同晶型密度
 
+- 在 Columns 列中选中 Density，可查看不同晶型密度
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240522-105125.png" alt="Image Description" width="700">
+</p>
 
 
 
