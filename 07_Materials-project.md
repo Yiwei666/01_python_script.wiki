@@ -50,7 +50,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240522-105125.png" alt="Image Description" width="1000">
 </p>
 
-- 输入分子式进行筛选
+- 输入分子式进行筛选，注意查看 `Energy Above Hull` 接近0的晶型密度，代表比较稳定的相
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240522-105705.png" alt="Image Description" width="1000">
