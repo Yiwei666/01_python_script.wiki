@@ -3,7 +3,7 @@
 
 # 建模日志
 
-### 1. AIMD 和体相传统 Metadynamics
+### 1. AIMD和体相传统Metadynamics
 
 1. 渣硅混合体系从头算分子动力学模拟 （编号：23-32）
 
