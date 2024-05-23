@@ -54,6 +54,15 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-173929.png" alt="Image Description" width="700">
 </p>
 
+8. CASTEP>Calculation>File>Save Files>.cell文件（注意这一步不要选择高对称性）
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-185659.png" alt="Image Description" width="700">
+</p>
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-185911.png" alt="Image Description" width="700">
+</p>
 
 
 ### 参考资料 
