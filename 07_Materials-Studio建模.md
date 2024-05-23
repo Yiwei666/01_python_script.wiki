@@ -3,7 +3,13 @@
 
 # 建模日志
 
-### 1. AIMD和体相传统Metadynamics
+### 1. Materials Studio建模文档
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-164803.png" alt="Image Description" width="500">
+</p>
+
+### 2. AIMD和体相传统Metadynamics
 
 1. 含B混合体系
 
