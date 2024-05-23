@@ -5,12 +5,17 @@
 
 ### 1. AIMD和体相传统Metadynamics
 
+- 含B混合体系
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-162843.png" alt="Image Description" width="350">
+</p>
+
 1. 渣硅混合体系从头算分子动力学模拟 （编号：23-32）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-153454.png" alt="Image Description" width="350">
 </p>
-
 
 2.  均相体系从头算分子动力学模拟 （编号：33-43）
 
