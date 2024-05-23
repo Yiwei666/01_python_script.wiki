@@ -33,6 +33,8 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-171454.png" alt="Image Description" width="450">
 </p>
 
+- 元素添加完成后仔细检查，确保命名与元素实际名称对应，且一个 `3D Atomistic Document` 只添加了一个原子
+
 
 
 ### 参考资料 
