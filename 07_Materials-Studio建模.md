@@ -1,7 +1,14 @@
+# 1. Materials Studio 建模
 
 
 
-# 建模日志
+
+
+### 参考资料 
+
+https://blog.sciencenet.cn/blog-3445569-1278388.html
+
+# 3. 建模日志
 
 ### 1. Materials Studio建模文档
 
