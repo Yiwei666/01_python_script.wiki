@@ -56,8 +56,6 @@
 
 8. CASTEP>Calculation>File>Save Files>.cell文件（注意这一步不要选择高对称性）
 
-- 生成.cell文件，位于 `C:\Users\sun78\Documents\Materials Studio Projects\PGM_doped_Si_slag_Files\Documents\73_Si-Pt\Si AC Construct\Si CASTEP Energy`目录下
-
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-185659.png" alt="Image Description" width="700">
 </p>
@@ -65,6 +63,17 @@
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-185911.png" alt="Image Description" width="700">
 </p>
+
+- 生成.cell文件，位于 `C:\Users\sun78\Documents\Materials Studio Projects\PGM_doped_Si_slag_Files\Documents\73_Si-Pt\Si AC Construct\Si CASTEP Energy`目录下，其中包含有盒子的边长信息，如下所示。
+
+```
+%BLOCK LATTICE_CART
+      16.441104460041174       0.000000000000000       0.000000000000000
+       0.000000000000000      16.441104460041174       0.000000000000000
+       0.000000000000000       0.000000000000000      16.441104460041174
+%ENDBLOCK LATTICE_CART
+```
+
 
 
 ### 参考资料 
