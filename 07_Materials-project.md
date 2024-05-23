@@ -1,6 +1,10 @@
 # Materials project
 
-- 网址：https://next-gen.materialsproject.org/
+1. 介绍
+
+Materials Project 是一项开放获取的研究项目，旨在利用高通量计算和数据科学方法来加速材料科学的发现和设计。该项目由美国劳伦斯伯克利国家实验室、麻省理工学院等机构合作推动，由美国能源部资助。Materials Project 提供了一个广泛的数据库，其中包含数十万种材料的计算属性，这些属性基于密度泛函理论（DFT）和其他高级计算方法。
+
+2. 网址：https://next-gen.materialsproject.org/
 
 # 1. 查看三元相图
 
