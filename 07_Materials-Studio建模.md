@@ -35,10 +35,16 @@
 
 - 元素添加完成后仔细检查，确保命名与元素实际名称对应，且一个 `3D Atomistic Document` 只添加了一个原子
 
-5. 新建模型文件夹并重命名，依次点击Modules，Amorphous  Cell，Calculation，
+5. 新建模型文件夹并重命名，依次点击Modules，Amorphous  Cell，Calculation
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-172805.png" alt="Image Description" width="700">
+</p>
+
+6. 依次：修改密度，添加原子种类和数量，点击`options`，修改温度
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-173409.png" alt="Image Description" width="700">
 </p>
 
 
