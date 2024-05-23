@@ -17,23 +17,23 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-162843.png" alt="Image Description" width="350">
 </p>
 
-2. 渣硅混合体系从头算分子动力学模拟 （编号：23-32）
+2. 两相从头算分子动力学模拟 （编号：23-32）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-153454.png" alt="Image Description" width="350">
 </p>
 
-3.  掺杂均相体系从头算分子动力学模拟 （编号：33-43）
-
-<p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240523-164938.png" alt="Image Description" width="350">
-</p>
+3.  两相从头算分子动力学模拟 （编号：33-43）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-161838.png" alt="Image Description" width="350">
 </p>
 
 4. 均相体系从头算分子动力学模拟 （编号：47-59）
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-164938.png" alt="Image Description" width="350">
+</p>
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-161302.png" alt="Image Description" width="350">
