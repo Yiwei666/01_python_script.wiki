@@ -5,45 +5,45 @@
 
 ### 1. AIMD和体相传统Metadynamics
 
-- 含B混合体系
+1. 含B混合体系
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-162843.png" alt="Image Description" width="350">
 </p>
 
-1. 渣硅混合体系从头算分子动力学模拟 （编号：23-32）
+2. 渣硅混合体系从头算分子动力学模拟 （编号：23-32）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-153454.png" alt="Image Description" width="350">
 </p>
 
-2.  均相体系从头算分子动力学模拟 （编号：33-43）
+3.  均相体系从头算分子动力学模拟 （编号：33-43）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-161838.png" alt="Image Description" width="350">
 </p>
 
-3. 均相体系从头算分子动力学模拟 （编号：47-59）
+4. 均相体系从头算分子动力学模拟 （编号：47-59）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-161302.png" alt="Image Description" width="350">
 </p>
 
 
-4. 均相体系传统元动力学模拟 （编号：65-72）
+5. 均相体系传统元动力学模拟 （编号：65-72）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-154210.png" alt="Image Description" width="350">
 </p>
 
 
-- CaF2组元
+6. CaF2组元
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-162148.png" alt="Image Description" width="350">
 </p>
 
-- B2O3组元
+7. B2O3组元
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-162338.png" alt="Image Description" width="350">
