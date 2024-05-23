@@ -21,7 +21,11 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-170913.png" alt="Image Description" width="700">
 </p>
 
+4. 右键点击 `display style`，选择 `ball and stick`
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-171134.png" alt="Image Description" width="700">
+</p>
 
 
 ### 参考资料 
