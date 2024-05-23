@@ -15,6 +15,13 @@
 </p>
 
 
+3. 重命名元素名称，在元素周期表中添加元素
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-170913.png" alt="Image Description" width="700">
+</p>
+
+
 
 
 ### 参考资料 
