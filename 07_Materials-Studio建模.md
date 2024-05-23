@@ -74,14 +74,25 @@
 %ENDBLOCK LATTICE_CART
 ```
 
+- 使用OVITO可以导出.xyz文件
+- 使用VESTA可以对.cell文件进行可视化
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-190638.png" alt="Image Description" width="700">
+</p>
 
 ### 参考资料 
 
 https://blog.sciencenet.cn/blog-3445569-1278388.html
 
 
+
+
 # 2. 注意事项
+
+
+
+
 
 
 # 3. 建模日志
