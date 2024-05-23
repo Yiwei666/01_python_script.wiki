@@ -1,6 +1,12 @@
 # 1. Materials Studio 建模
 
+### 1. 建模流程
 
+1. 右键，New，Folder
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-165918.png" alt="Image Description" width="700">
+</p>
 
 
 
