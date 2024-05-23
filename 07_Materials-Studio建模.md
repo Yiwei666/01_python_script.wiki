@@ -41,7 +41,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-172805.png" alt="Image Description" width="700">
 </p>
 
-6. 依次：修改密度，添加原子种类和数量，点击`options`，修改温度
+6. 依次：修改密度，添加原子种类和数量，点击`options`，修改温度，最后点击`run`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-173409.png" alt="Image Description" width="700">
