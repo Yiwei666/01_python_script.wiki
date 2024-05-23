@@ -56,6 +56,8 @@
 
 8. CASTEP>Calculation>File>Save Files>.cell文件（注意这一步不要选择高对称性）
 
+- 生成.cell文件，位于 `C:\Users\sun78\Documents\Materials Studio Projects\PGM_doped_Si_slag_Files\Documents\73_Si-Pt\Si AC Construct\Si CASTEP Energy`目录下
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-185659.png" alt="Image Description" width="700">
 </p>
