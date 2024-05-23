@@ -1,6 +1,6 @@
 # 1. Materials Studio 建模
 
-### 1. 建模流程
+### 1. 无定形体系建模流程
 
 1. 右键，New，Folder，推荐命名为 elements
 
