@@ -23,7 +23,11 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-153454.png" alt="Image Description" width="350">
 </p>
 
-3.  均相体系从头算分子动力学模拟 （编号：33-43）
+3.  掺杂均相体系从头算分子动力学模拟 （编号：33-43）
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240523-164938.png" alt="Image Description" width="350">
+</p>
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-161838.png" alt="Image Description" width="350">
