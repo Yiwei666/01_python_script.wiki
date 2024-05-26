@@ -65,6 +65,13 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-135631.png" alt="Image Description" width="700">
 </p>
 
+- apply成功后的信息如下
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-135945.png" alt="Image Description" width="700">
+</p>
+
+4. 
 
 
 
