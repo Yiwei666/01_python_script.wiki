@@ -83,6 +83,12 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-140539.png" alt="Image Description" width="700">
 </p>
 
+- 设置图像的横轴和纵轴坐标范围，添加网格等
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-141051.png" alt="Image Description" width="700">
+</p>
+
 
 
 
