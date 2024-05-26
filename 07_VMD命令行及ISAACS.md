@@ -44,3 +44,11 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 # 2. ISAACS分析
 
 ### 1. 计算RDF
+
+1. 新建 projects
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-134858.png" alt="Image Description" width="700">
+</p>
+
+
