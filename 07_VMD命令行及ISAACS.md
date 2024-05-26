@@ -77,5 +77,12 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-140253.png" alt="Image Description" width="700">
 </p>
 
+- 同步获取配位数曲线
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-140539.png" alt="Image Description" width="700">
+</p>
+
+
 
 
