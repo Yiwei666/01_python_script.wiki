@@ -89,6 +89,10 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-141051.png" alt="Image Description" width="700">
 </p>
 
+- 保存曲线数据到桌面，采用默认文件名即可
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-141553.png" alt="Image Description" width="700">
+</p>
 
 
