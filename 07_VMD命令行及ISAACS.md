@@ -95,4 +95,12 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-141553.png" alt="Image Description" width="700">
 </p>
 
+- 可以将数据文件保存到桌面上自定义的文件夹中
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-142735.png" alt="Image Description" width="700">
+</p>
+
+
+
 
