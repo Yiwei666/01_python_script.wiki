@@ -52,7 +52,7 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 </p>
 
 
-2. 导入文件，最后点击 apply
+2. 导入文件，此处先不要点击 apply
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-135048.png" alt="Image Description" width="700">
