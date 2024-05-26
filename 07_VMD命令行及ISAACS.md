@@ -13,7 +13,7 @@ pbc box -color red
 2. 处理含有真实轨迹的多帧xyz文件获取周期性坐标
 
 ```
-pbc set {a b c alpha beta gamma } -all    #对所有帧添加晶胞信息
+pbc set {a b c alpha beta gamma } -all    # 对所有帧添加晶胞信息
 pbc wrap -all                             # 获取周期性结构
 ```
 
@@ -21,8 +21,8 @@ pbc wrap -all                             # 获取周期性结构
 
 ```
 pbc set {a b c alpha beta gamma } -all
-pbc -unwrap                               #可以将此晶胞内原子脱除周期性
-pbc box -on                               #可显示晶胞边界
+pbc -unwrap                               # 可以将此晶胞内原子脱除周期性
+pbc box -on                               # 可显示晶胞边界
 ```
 
 
@@ -43,4 +43,4 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 
 # 2. ISAACS分析
 
-
+### 1. 计算RDF
