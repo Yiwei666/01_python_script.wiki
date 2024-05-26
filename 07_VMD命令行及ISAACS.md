@@ -71,7 +71,7 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-135945.png" alt="Image Description" width="700">
 </p>
 
-4. 计算径向分布函数曲线
+4. 计算径向分布函数和配位数曲线
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-140253.png" alt="Image Description" width="700">
@@ -101,6 +101,10 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 <img src="https://19640810.xyz/05_image/01_imageHost/20240526-142735.png" alt="Image Description" width="700">
 </p>
 
+5. 基于原子对截断半径计算配位结构信息
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240526-171616.png" alt="Image Description" width="700">
+</p>
 
 
