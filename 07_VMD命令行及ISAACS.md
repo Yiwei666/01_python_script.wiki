@@ -1,3 +1,5 @@
+# 1. VMD命令行
+
 1. 获取周期性结构以及加方框，对于单帧单个结构
 
 ```
@@ -37,3 +39,8 @@ create Rep 后 就有两个rep了，比如对碳（C）和氢（H）进行调整
 得到的两种选择方式，在Drawing Method 用VDW调整大小
 
 最后可以再创建一个rep (create Rep), selected ATOMS框中输入all,确认，然后用 dynamic bonds进行成键调整。
+
+
+# 2. ISAACS分析
+
+
