@@ -134,7 +134,7 @@ https://blog.sciencenet.cn/blog-3445569-1278388.html
 </p>
 
 
-5. 均相体系传统元动力学模拟 （编号：65-72）
+5. 均相及两相体系元动力学模拟 （编号：65-72）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240523-154210.png" alt="Image Description" width="350">
