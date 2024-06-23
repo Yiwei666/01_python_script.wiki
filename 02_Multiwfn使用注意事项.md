@@ -4,7 +4,7 @@
 
 [Multiwfn_3.8_dev Software Manual](http://sobereva.com/multiwfn/misc/Multiwfn_3.8_dev.pdf)
 
-注意事项   
+# 1. 注意事项   
 
 1. Multiwfn波函数分析没有考虑K点采样，因此cp2k计算时推荐采用gamma点计算，单胞的尺寸要足够大来避免K点采样的需求。具体参考手册3.8版本的p51页。  
 
