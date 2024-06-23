@@ -18,7 +18,7 @@
 4. 通常molden文件中没有像wfn或者fch文件那样记录核电荷（nuclear charges），因此依赖于核电荷的波函数分析，如静电势，在采用赝势进行计算时会出现问题。通过在molden文件的开头插入[Nval]小节来确定各元素的价电子能够解决该问题。具体参考手册3.8版本的2.5小节输入文件和波函数类型，p16页。   
 
 
-5. Multiwfn支持的实空间函数可以参考手册3.8版本的p6。Multiwfn引用信息参考p8。Multiwfn在windows下的使用参考p12。Multiwfn的并行计算参考p13，2.4小节。关于实空间函数的具体定义可以参考2.6小节，p20页。用户自定义的实空间函数可以参考2.7小节，p32。关于图的类型和尺寸设置可以参考2.8小节，p47页。关于周期性体系的波函数分析可以参考2.9小节，p47页。关于cp2k输出molden文件的关键词设置以及molden文件的修改（添加晶格信息和价电子信息），可以参考2.9小节，p49页。相关博客可以参考http://sobereva.com/651     
+5. Multiwfn支持的实空间函数可以参考手册3.8版本的p6。Multiwfn引用信息参考p8。Multiwfn在windows下的使用参考p12。Multiwfn的并行计算参考p13，2.4小节。关于实空间函数的具体定义可以参考2.6小节，p20页。用户自定义的实空间函数可以参考2.7小节，p32。关于图的类型和尺寸设置可以参考2.8小节，p47页。关于周期性体系的波函数分析可以参考2.9小节，p47页。     
 
 6. pdf文件的页数=手册的页数+20   
 
@@ -36,7 +36,9 @@
 
 # 2. molden文件
 
-11. 在载入cp2k产生的.molden文件时，注意需要先修改其格式。在原有格式中需要插入效核电荷数和晶格参数，如下。 
+1. 关于cp2k输出molden文件的关键词设置以及molden文件的修改（添加晶格信息和价电子信息），可以参考2.9小节，p49页。相关博客可以参考 `http://sobereva.com/651`
+
+2. 在载入cp2k产生的.molden文件时，注意需要先修改其格式。在原有格式中需要插入效核电荷数和晶格参数，如下。 
 
 
 ```
@@ -52,9 +54,9 @@
 推荐修改后的molden文件重命名，参考命名modify-SiTiB410-MOS.molden
  
  
-12. 注意使用cp2k的OT算法输出的molden文件中没有轨道能级信息（Ene=0），全都为0。需要用对角化方法才行。  
+3. 注意使用cp2k的OT算法输出的molden文件中没有轨道能级信息（Ene=0），全都为0。需要用对角化方法才行。  
 
-13. cp2k的inp文件设置输出molden文件的关键词
+4. cp2k的inp文件设置输出molden文件的关键词
 
 ```
 The .molden file exported by CP2K can be used as input file of Multiwfn. In order to generate it, you should add the following content in the $DFT section of input file
