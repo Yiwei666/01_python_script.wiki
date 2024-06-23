@@ -52,7 +52,8 @@
  Si       1      14      24.236605       3.683180      24.676909
 ```
 推荐修改后的molden文件重命名，参考命名modify-SiTiB410-MOS.molden
- 
+
+💎 赝势简化后的价层电子数参考：https://github.com/Yiwei666/cp2k/blob/master/data/BASIS_MOLOPT
  
 3. 注意使用cp2k的OT算法输出的molden文件中没有轨道能级信息（Ene=0），全都为0。需要用对角化方法才行。  
 
