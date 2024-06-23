@@ -137,6 +137,9 @@ q // "q": Exit program gracefully
 
 - 运行脚本方法：打开cmd命令行窗口，执行 `Multiwfn C:\Users\sun78\Desktop\cp2k_model\56_SiTiB-E\410-OT-200atoms\modify-SiTiB410-MOS-1_0.molden < 01_Mayer键级分析脚本.txt > 键级分析_out.txt` 命令即可，在脚本中 `//` 代表注释
 
+- 运行脚本得到：`bndmat.txt`存储了键级信息，`键级分析_out.txt` 存储了终端输出日志信息
+
+
 ### 2. 创建cp2k输入文件
 
 ***
