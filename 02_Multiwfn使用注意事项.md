@@ -28,10 +28,11 @@
 
 8. 使用Multiwfn批量处理任务，可以参考手册5.2和5.3小节，p1017，以及博客http://sobereva.com/612    
 
-9. cp2k中一般常用的基组文件位于cp2k-master\data\BASIS_MOLOPT文件中。  
+9. cp2k中一般常用的基组文件位于 `cp2k-master\data\BASIS_MOLOPT` 文件中。  
 
 
-10. 双击启动Multiwfn软件，或者在cmd命令行窗口输入`multiwfn`同样能够启动。按`Enter`键可以在GUI窗口中选择载入的文件。按`o`可以重载上次使用的文件。
+10. 双击启动 Multiwfn 软件，或者在cmd命令行窗口输入`multiwfn`同样能够启动。按`Enter`键可以在GUI窗口中选择载入的文件。按`o`可以重载上次使用的文件。
+
 
 # 2. molden文件
 
@@ -54,6 +55,7 @@
 12. 注意使用cp2k的OT算法输出的molden文件中没有轨道能级信息（Ene=0），全都为0。需要用对角化方法才行。  
 
 13. cp2k的inp文件设置输出molden文件的关键词
+
 ```
 The .molden file exported by CP2K can be used as input file of Multiwfn. In order to generate it, you should add the following content in the $DFT section of input file
 
