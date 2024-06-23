@@ -1,4 +1,4 @@
-注意：Multiwfn相关手册位于 D:\onedrive\计算化学公社 目录下  
+注意：Multiwfn相关手册位于 `D:\onedrive\计算化学公社` 目录下  
 
 [Multiwfn_3.7 Software Manual](http://sobereva.com/multiwfn/misc/Multiwfn_3.7.pdf)
 
@@ -32,6 +32,8 @@
 
 
 10. 双击启动Multiwfn软件，或者在cmd命令行窗口输入`multiwfn`同样能够启动。按`Enter`键可以在GUI窗口中选择载入的文件。按`o`可以重载上次使用的文件。
+
+# 2. molden文件
 
 11. 在载入cp2k产生的.molden文件时，注意需要先修改其格式。在原有格式中需要插入效核电荷数和晶格参数，如下。 
 
