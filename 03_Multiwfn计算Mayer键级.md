@@ -1,14 +1,13 @@
-# 关键词
+# 1. 关键词
+
 - Mayer键级分析
 - 创建cp2k输入文件
 - Mulliken电荷布居分析
 - ELF分析
 
 
+### 1. 实空间函数分析
 
-
-### Real space functions supported by Multiwfn
----
 ```
 (1)电子密度
 (2)电子密度的梯度
@@ -32,11 +31,11 @@
 (20)电子离域范围函数(EDR)
 (21)轨道重叠距离函数D(r)
 (22)独立梯度模型(IGM）的δg函数 
-
 ```
 
-### Functions available for analyzing periodic wavefunction（P50）
----
+### 2. 周期性波函数分析（P50）
+
+
 * Viewing orbitals (main function 0)
 * Calculate properties at a point (main function 1)
 
@@ -65,7 +64,8 @@
 键级分析（9），
 
 
-# Multiwfn 软件目录
+
+# 2. Multiwfn 软件目录
 
 
 ```
